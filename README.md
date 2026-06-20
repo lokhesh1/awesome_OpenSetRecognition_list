@@ -72,6 +72,12 @@
 
 <a name="papers-osr-dnn"></a>
 ### Deep Neural Network-based
+##### 2026
+- [Open-Set Recognition of Human Activities from Head-Mounted Inertial Sensor](https://www.mdpi.com/1424-8220/26/3/1079). Angela Cortese, Sarah Solbiati, Alice Scandelli, Andrea Giudici, Niccolò Antonello, Diana Trojaniello, Giacomo Boracchi, Enrico Gianluca Caiani. (**Sensors 2026**).
+- [FullAUC Optimization for Open-Set Recognition in Remote Sensing Images](https://ieeexplore.ieee.org/document/11343875). Xiao-Lei Zhang, Zijun Huang, Jichao Zhang, Zhe Cao, Lei Zhao, Menglong Xu, Cheng-Lin Liu. (**IEEE TGRS 2026**).
+- [Benchmarking Open-Set Recognition Beyond Vision-Language Pre-training](https://openreview.net/forum?id=mFTmKxA19G). Yuxuan Liu, Zhongqi Yue, Kun Kuang, Fengda Zhang, Hanwang Zhang. (**ICLR 2026**).
+- [Boosting Open Set Recognition Performance through Modulated Representation Learning](https://iclr.cc/virtual/2026/poster/10006777). Amit Kumar Kundu, Vaishnavi Patil, Joseph JaJa. (**ICLR 2026**).
+
 ##### 2023
 - [Understanding open-set recognition by Jacobian norm and inter-class separation](https://www.sciencedirect.com/science/article/abs/pii/S0031320323006404) ([Arxiv](https://arxiv.org/abs/2209.11436)) Jaewoo Park, Hojin Park, Eunju Jeong, Andrew Beng Jin Teoh (**Pattern Recognition 2023**)
 - [Deep Learning-Based Material Characterization Using FMCW Radar With Open-Set Recognition Technique](https://doi.org/10.1109/TMTT.2023.3276053). Salah Abouzaid, Timo Jaeschke, Simon Kueppers, Jan Barowski, Nils Pohl. (**IEEE TMTT 2023**). [[code]](https://github.com/Salah-Abouzaid/MaterialCharML.git).
